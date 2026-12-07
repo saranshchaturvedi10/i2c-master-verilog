@@ -45,3 +45,11 @@ again after the fix.
 - Slave address phase and read transfers
 - Analog model of the bus (pull-up resistor vs rise time) in ngspice
 - I3C extension
+
+## Waveforms
+
+### START, 8 data bits, ACK, STOP
+![I2C transfer with ACK](screenshots/day6_ack.png)
+
+### Self-checking testbench output
+![PASS and FAIL runs](screenshots/day7_pass_fail.png)
