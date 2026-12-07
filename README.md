@@ -53,3 +53,9 @@ again after the fix.
 
 ### Self-checking testbench output
 ![PASS and FAIL runs](screenshots/day7_pass_fail.png)
+
+### Earlier steps
+![Shift register](screenshots/day2_shift_reg.png)
+![START and STOP](screenshots/day3_start_stop.png)
+![State machine](screenshots/day4_state_machine.png)
+![8-bit transfer](screenshots/day5_8bit_transfer.png)
